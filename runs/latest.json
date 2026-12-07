@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "candidate_domains": 1730,
-  "attempted": 1,
-  "successful": 0,
-  "changed": 0,
-  "unchanged": 0,
-  "failed": 1,
+  "attempted": 30,
+  "successful": 24,
+  "changed": 11,
+  "unchanged": 13,
+  "failed": 6,
   "current_screenshots": 522,
-  "images": 1833,
-  "total_observations": 2684,
+  "images": 1839,
+  "total_observations": 2695,
   "vantage": "external-web"
 }
