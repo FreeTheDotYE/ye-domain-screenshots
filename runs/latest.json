@@ -4,11 +4,11 @@
   "candidate_domains": 1731,
   "attempted": 30,
   "successful": 29,
-  "changed": 18,
-  "unchanged": 11,
+  "changed": 20,
+  "unchanged": 9,
   "failed": 1,
   "current_screenshots": 523,
-  "images": 1884,
-  "total_observations": 2755,
+  "images": 1896,
+  "total_observations": 2775,
   "vantage": "external-web"
 }
