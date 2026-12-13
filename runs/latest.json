@@ -3,12 +3,12 @@
   "date": "2026-12-13",
   "candidate_domains": 1734,
   "attempted": 30,
-  "successful": 3,
-  "changed": 1,
+  "successful": 9,
+  "changed": 7,
   "unchanged": 2,
-  "failed": 27,
+  "failed": 21,
   "current_screenshots": 526,
-  "images": 1952,
-  "total_observations": 2859,
+  "images": 1957,
+  "total_observations": 2866,
   "vantage": "external-web"
 }
